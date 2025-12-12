@@ -1,11 +1,10 @@
-generator client {
-  provider = "prisma-client-js"
-}
+import { defineConfig } from "@prisma/config";
 
-datasource db {
-  provider = "postgresql"
- url      = env("DATABASE_URL")
-}
+export default defineConfig({
+  migrations: {
+    seed: "bun ./prisma/seed.ts",
+  },
+});
 
 model User {
   id            String    @id @default(cuid())

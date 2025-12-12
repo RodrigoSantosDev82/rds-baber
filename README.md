@@ -1,3 +1,9 @@
+- Setup do Banco
+- Seeding do banco (colocar dados)
+- Introdução ao next.js
+- Introdução ao Tailwind e Shandcn
+- Git Hooks
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
